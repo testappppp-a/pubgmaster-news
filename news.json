@@ -1,1 +1,8 @@
-
+{
+  "tag": "update",
+  "title": "عنوان خبر",
+  "summary": "خلاصه",
+  "body": "متن کامل",
+  "image": "media/photo1.jpg",
+  "video": "media/clip.mp4"
+}
